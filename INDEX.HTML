@@ -3,8 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <meta name="theme-color" content="#1B2653">
-  <title>SAIS Group · Germany Opportunity Card & Europe Study Visa</title>
+  <title>SAIS Group · Instant Form</title>
   
   <!-- META PIXEL CODE START -->
   <script>
@@ -24,418 +23,60 @@
   /></noscript>
   <!-- META PIXEL CODE END -->
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
   <style>
-    :root {
-      --navy: #1B2653;
-      --navy-light: #2A3875;
-      --gold: #D4AF37;
-      --gold-light: #F3E5AB;
-      --gold-hover: #C59B27;
-      --bg-color: #F8F9FC;
-      --white: #FFFFFF;
-      --text-dark: #1e293b;
-      --text-light: #64748b;
-      --border: #E2E8F0;
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background-color: var(--bg-color);
-      background-image: radial-gradient(circle at top right, rgba(212, 175, 55, 0.08) 0%, transparent 40%),
-                        radial-gradient(circle at bottom left, rgba(27, 38, 83, 0.05) 0%, transparent 40%);
-      color: var(--text-dark);
-      line-height: 1.5;
-      padding: 0;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .landing-container {
-      max-width: 680px;
-      width: 100%;
-      margin: 0 auto;
-      background: var(--white);
-      border-radius: 0;
-      box-shadow: none;
-      padding: 1.5rem 1.2rem 2rem;
-      position: relative;
-      overflow: hidden;
-      min-height: 100vh;
-    }
-
-    .landing-container::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 5px;
-      background: linear-gradient(90deg, var(--navy) 0%, var(--gold) 50%, var(--navy) 100%);
-    }
-
-    .brand {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      margin-bottom: 1.2rem;
-      margin-top: 0.5rem;
-    }
-
-    .logo-img {
-      max-width: 160px;
-      width: 100%;
-      height: auto;
-      margin-bottom: 0.5rem;
-      border-radius: 8px;
-      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.08));
-    }
-
-    .brand h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.6rem;
-      font-weight: 700;
-      color: var(--navy);
-      line-height: 1.2;
-      margin-bottom: 0.1rem;
-    }
-
-    .brand span {
-      font-size: 0.75rem;
-      font-weight: 600;
-      color: var(--gold-hover);
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-    }
-
-    .instant-badge {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.4rem;
-      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
-      color: var(--gold-light);
-      font-size: 0.75rem;
-      font-weight: 600;
-      padding: 0.5rem 1rem;
-      border-radius: 50px;
-      margin: 0 auto 1.2rem;
-      width: fit-content;
-      box-shadow: 0 4px 12px rgba(27, 38, 83, 0.2);
-      border: 1px solid var(--gold);
-    }
-
-    .tabs {
-      display: flex;
-      gap: 0.5rem;
-      margin-bottom: 1.2rem;
-      background: var(--bg-color);
-      padding: 0.3rem;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-    }
-
-    .tab-btn {
-      flex: 1;
-      background: transparent;
-      border: none;
-      padding: 0.7rem 0.3rem;
-      font-weight: 600;
-      font-size: 0.8rem;
-      color: var(--text-light);
-      border-radius: 8px;
-      cursor: pointer;
-      transition: all 0.3s ease;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.3rem;
-      font-family: 'Inter', sans-serif;
-    }
-
-    .tab-btn i { font-size: 0.9rem; }
-
-    .tab-btn.active {
-      background: var(--white);
-      color: var(--navy);
-      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-      border: 1px solid rgba(212, 175, 55, 0.4);
-    }
-    .tab-btn.active i { color: var(--gold); }
-
-    .form-group {
-      margin-bottom: 1rem;
-      text-align: left;
-    }
-
-    .form-row {
-      display: flex;
-      flex-direction: column; 
-      gap: 0;
-    }
-
-    label {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 600;
-      margin-bottom: 0.3rem;
-      color: var(--navy);
-    }
-
-    label i {
-      color: var(--gold);
-      margin-right: 0.3rem;
-      font-size: 0.8rem;
-    }
-
-    input, select {
-      width: 100%;
-      padding: 0.9rem 0.8rem;
-      font-size: 16px;
-      font-family: 'Inter', sans-serif;
-      background: var(--white);
-      border: 1.5px solid var(--border);
-      border-radius: 10px;
-      transition: all 0.2s ease;
-      color: var(--text-dark);
-      font-weight: 500;
-      appearance: none;
-    }
-
-    input:focus, select:focus {
-      outline: none;
-      border-color: var(--gold);
-      box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
-    }
-
-    input::placeholder { color: #94a3b8; font-weight: 400; }
-
-    select {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231B2653' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
-      background-repeat: no-repeat;
-      background-position: right 0.8rem center;
-      background-size: 1rem;
-    }
-
-    .age-hint {
-      font-size: 0.65rem;
-      color: #b45309;
-      background: #fffbeb;
-      padding: 0.15rem 0.4rem;
-      border-radius: 4px;
-      margin-left: 0.2rem;
-      font-weight: 600;
-      border: 1px solid #fcd34d;
-    }
-
-    .btn {
-      width: 100%;
-      padding: 1.1rem;
-      border: none;
-      border-radius: 12px;
-      font-weight: 700;
-      font-size: 1rem;
-      font-family: 'Inter', sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.5rem;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      margin-top: 0.5rem;
-    }
-
-    .btn-primary {
-      background: var(--navy);
-      color: var(--gold-light);
-      box-shadow: 0 6px 16px -4px rgba(27, 38, 83, 0.3);
-      border: 1px solid var(--navy);
-    }
-    .btn-primary:active { background: var(--navy-light); transform: scale(0.98); }
-
-    .btn-secondary {
-      background: var(--gold);
-      color: var(--navy);
-      box-shadow: 0 6px 16px -4px rgba(212, 175, 55, 0.3);
-      border: 1px solid var(--gold);
-    }
-    .btn-secondary:active { background: var(--gold-hover); transform: scale(0.98); }
-
-    .btn-whatsapp {
-      background: #25D366;
-      color: white;
-      box-shadow: 0 6px 16px -4px rgba(37, 211, 102, 0.3);
-    }
-    .btn-whatsapp:active { background: #20b859; transform: scale(0.98); }
-
-    .contact-note {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.4rem;
-      background: #F8F9FC;
-      padding: 0.8rem;
-      border-radius: 10px;
-      margin-top: 1.2rem;
-      font-size: 0.8rem;
-      font-weight: 500;
-      color: var(--navy);
-      border: 1px dashed var(--gold);
-      text-align: center;
-      flex-wrap: wrap;
-    }
-    .contact-note i { color: #25D366; font-size: 1.1rem; }
-
-    .returning-client-box {
-      background: #F0FDF4;
-      border-radius: 10px;
-      padding: 0.8rem;
-      margin-bottom: 1rem;
-      border: 1px solid #bbf7d0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-    .returning-client-box p {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: #166534;
-      display: flex;
-      align-items: center;
-      gap: 0.3rem;
-    }
-    .returning-client-box .btn-whatsapp {
-      width: 100%;
-      padding: 0.8rem;
-      font-size: 0.9rem;
-      margin-top: 0.2rem;
-      border-radius: 8px;
-    }
-
+    /* Keep your existing CSS here... */
+    body { font-family: 'Inter', sans-serif; background: #F8F9FC; padding: 20px; display: flex; justify-content: center; }
+    .landing-container { max-width: 600px; width: 100%; background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+    .form-group { margin-bottom: 15px; text-align: left; }
+    input, select { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px; }
+    .btn { width: 100%; padding: 15px; background: #1B2653; color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; }
     .hidden { display: none !important; }
-
-    @media (min-width: 600px) {
-      body { padding: 2rem 1rem; justify-content: center; }
-      .landing-container {
-        border-radius: 24px;
-        box-shadow: 0 25px 50px -12px rgba(27, 38, 83, 0.15), 0 0 0 1px rgba(212, 175, 55, 0.2);
-        padding: 2.5rem 2rem;
-        min-height: auto;
-      }
-      .logo-img { max-width: 200px; }
-      .brand h1 { font-size: 2rem; }
-      .brand span { font-size: 0.9rem; }
-      .instant-badge { font-size: 0.85rem; }
-      
-      .tab-btn { font-size: 0.95rem; padding: 0.9rem 0.5rem; }
-      
-      .form-row { flex-direction: row; gap: 1rem; }
-      .form-row .form-group { flex: 1 1 calc(50% - 0.5rem); }
-      label { font-size: 0.9rem; }
-      input, select { font-size: 0.95rem; padding: 1rem; }
-      
-      .btn { padding: 1rem; font-size: 1.05rem; }
-      .btn:hover { transform: translateY(-2px); }
-      
-      .returning-client-box { flex-wrap: nowrap; }
-      .returning-client-box .btn-whatsapp { width: auto; }
-      
-      .contact-note { font-size: 0.9rem; padding: 1rem; }
-    }
   </style>
 </head>
 <body>
 
   <div class="landing-container">
-    <div class="brand">
-      <img src="https://raw.githubusercontent.com/siasgroup/Sias-group/main/LOGO.jpg" alt="SAIS Group Logo" class="logo-img" onerror="this.style.display='none'">
-      <h1>SAIS Group</h1>
-      <span>Where Dreams Become Reality</span>
-    </div>
-
-    <div class="instant-badge">
-      <i class="fas fa-bolt"></i> Instant Assessment Form
-    </div>
-
-    <div class="tabs">
-      <button class="tab-btn active" id="tabGermany" onclick="setActiveTab('germany')">
-        <i class="fas fa-briefcase"></i> Opportunity Card
-      </button>
-      <button class="tab-btn" id="tabEurope" onclick="setActiveTab('europe')">
-        <i class="fas fa-graduation-cap"></i> Study Visa
-      </button>
-    </div>
-
-    <div id="returningClientBox" class="returning-client-box hidden">
-      <p><i class="fas fa-check-circle" style="color:#25D366;"></i> You've already applied!</p>
-      <button class="btn-whatsapp" onclick="openWhatsAppForCV()">
-        <i class="fab fa-whatsapp"></i> Submit your CV
-      </button>
-    </div>
+    <h1 style="color: #1B2653; text-align: center;">SAIS Group Test Form</h1>
+    <p style="text-align: center; margin-bottom: 20px;">Please fill out the form to test the Google Sheet connection.</p>
 
     <form id="applicationForm">
       <div class="form-group">
-        <label for="fullName"><i class="fas fa-user"></i> Full Name</label>
-        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+        <label>Full Name</label>
+        <input type="text" id="fullName" placeholder="Enter Name" required>
       </div>
-
-      <div class="form-row">
-        <div class="form-group">
-          <label for="nationality"><i class="fas fa-flag"></i> Nationality</label>
-          <input type="text" id="nationality" name="nationality" placeholder="e.g. Indian" required>
-        </div>
-        <div class="form-group">
-          <label for="age"><i class="fas fa-calendar-alt"></i> Age <span class="age-hint" id="ageHint">20-39</span></label>
-          <select id="age" name="age" required></select>
-        </div>
-      </div>
-
-      <div class="form-row">
-        <div class="form-group">
-          <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
-          <input type="tel" id="phone" name="phone" placeholder="+971 58 678 6350" required>
-        </div>
-        <div class="form-group">
-          <label for="whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp Number</label>
-          <input type="tel" id="whatsapp" name="whatsapp" placeholder="+971 58 678 6350" required>
-        </div>
-      </div>
-
-      <div class="form-row">
-        <div class="form-group">
-          <label for="currentCountry"><i class="fas fa-globe"></i> Current Country</label>
-          <input type="text" id="currentCountry" name="currentCountry" placeholder="e.g. UAE" required>
-        </div>
-        <div class="form-group">
-          <label for="position"><i class="fas fa-briefcase"></i> Applying For</label>
-          <select id="position" name="position" required>
-            <option value="" disabled selected>Select program</option>
-            <option value="Germany Opportunity Card">Germany Opportunity Card</option>
-            <option value="Europe Study Visa">Europe Study Visa</option>
-          </select>
-        </div>
-      </div>
-
       <div class="form-group">
-        <label for="education"><i class="fas fa-graduation-cap"></i> Education Level</label>
-        <select id="education" name="education" required>
-          <option value="" disabled selected>Select highest education</option>
+        <label>Nationality</label>
+        <input type="text" id="nationality" placeholder="Enter Nationality" required>
+      </div>
+      <div class="form-group">
+        <label>Age</label>
+        <input type="number" id="age" placeholder="Enter Age" required>
+      </div>
+      <div class="form-group">
+        <label>Phone</label>
+        <input type="tel" id="phone" placeholder="Enter Phone" required>
+      </div>
+      <div class="form-group">
+        <label>WhatsApp</label>
+        <input type="tel" id="whatsapp" placeholder="Enter WhatsApp" required>
+      </div>
+      <div class="form-group">
+        <label>Current Country</label>
+        <input type="text" id="currentCountry" placeholder="Enter Country" required>
+      </div>
+      <div class="form-group">
+        <label>Position</label>
+        <select id="position" required>
+          <option value="Germany Opportunity Card">Germany Opportunity Card</option>
+          <option value="Europe Study Visa">Europe Study Visa</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Education</label>
+        <select id="education" required>
           <option value="10th">10th</option>
           <option value="12th">12th</option>
           <option value="Diploma">Diploma</option>
@@ -445,168 +86,58 @@
         </select>
       </div>
 
-      <button type="submit" class="btn btn-primary" id="submitBtn">
-        <i class="fab fa-whatsapp" style="font-size: 1.2rem;"></i> Submit & Chat on WhatsApp
-      </button>
+      <button type="submit" class="btn" id="submitBtn">Submit Test</button>
     </form>
-
-    <div id="cvWhatsappSection" class="hidden" style="margin-top: 0.8rem;">
-      <button class="btn btn-secondary" onclick="openWhatsAppForCV()">
-        <i class="fab fa-whatsapp"></i> Already applied? Submit your CV
-      </button>
-    </div>
-
-    <div class="contact-note">
-      <i class="fab fa-whatsapp"></i>
-      <span>📞 <strong>+971 58 678 6350</strong> · Our team will contact you soon.</span>
-    </div>
   </div>
 
   <script>
-    // ---------- CONFIGURATION ----------
-    // YOUR NEW GOOGLE APPS SCRIPT URL
-    const GOOGLE_SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbwroKywEpte5lOiS2GX6hext9gSWOxsmtLYhK5sg_U5I1hL5FAellbV9ts-N0GX16IpOA/exec
-    const WHATSAPP_NUMBER = '971586786350'; 
+    // PUT YOUR NEW URL HERE!
+    const GOOGLE_SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbyr43ZYz0nHass5x4W5DEGoeehZSeLrB-kHCAyYqhCLVMlo5n00Szo3H1PaOsi0ngKFCg/exec';
 
-    // ---------- STATE ----------
-    let activeTab = 'germany';
-    let activeMinAge = 20;
-    let activeMaxAge = 39;
-
-    const form = document.getElementById('applicationForm');
-    const tabGermany = document.getElementById('tabGermany');
-    const tabEurope = document.getElementById('tabEurope');
-    const positionSelect = document.getElementById('position');
-    const ageSelect = document.getElementById('age');
-    const ageHint = document.getElementById('ageHint');
-    const returningClientBox = document.getElementById('returningClientBox');
-    const cvWhatsappSection = document.getElementById('cvWhatsappSection');
-    const whatsappInput = document.getElementById('whatsapp');
-    const phoneInput = document.getElementById('phone');
-    const submitBtn = document.getElementById('submitBtn');
-
-    function populateAgeDropdown(min, max) {
-      ageSelect.innerHTML = '<option value="" disabled selected>Select age</option>';
-      for (let i = min; i <= max; i++) {
-        const option = document.createElement('option');
-        option.value = i;
-        option.textContent = i;
-        ageSelect.appendChild(option);
-      }
-    }
-
-    function setActiveTab(tab) {
-      activeTab = tab;
-      if (tab === 'germany') {
-        tabGermany.classList.add('active');
-        tabEurope.classList.remove('active');
-        positionSelect.value = 'Germany Opportunity Card';
-        activeMinAge = 20;
-        activeMaxAge = 39;
-        ageHint.textContent = '20-39';
-        populateAgeDropdown(20, 39);
-      } else {
-        tabEurope.classList.add('active');
-        tabGermany.classList.remove('active');
-        positionSelect.value = 'Europe Study Visa';
-        activeMinAge = 20;
-        activeMaxAge = 35;
-        ageHint.textContent = '20-35';
-        populateAgeDropdown(20, 35);
-      }
-    }
-
-    positionSelect.addEventListener('change', function(e) {
-      if (e.target.value === 'Germany Opportunity Card') setActiveTab('germany');
-      else setActiveTab('europe');
-    });
-
-    function openWhatsAppForCV() {
-      const phone = whatsappInput.value.trim() || phoneInput.value.trim();
-      let message = `Hello SAIS Group, I have already applied for the ${activeTab === 'germany' ? 'Germany Opportunity Card' : 'Europe Study Visa'}. `;
-      if (phone) message += `My registered WhatsApp number is ${phone}. `;
-      message += `Please find my CV attached. I would like to submit my CV for further processing.`;
-      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-      window.open(url, '_blank');
-    }
-
-    // ---------- FORM SUBMIT (Using XMLHttpRequest for guaranteed Google Sheet storage) ----------
-    form.addEventListener('submit', function(e) {
+    document.getElementById('applicationForm').addEventListener('submit', function(e) {
       e.preventDefault();
+      
+      const submitBtn = document.getElementById('submitBtn');
+      submitBtn.innerText = "Processing...";
+      submitBtn.disabled = true;
 
       const data = {
-        fullName: document.getElementById('fullName').value.trim(),
-        nationality: document.getElementById('nationality').value.trim(),
+        fullName: document.getElementById('fullName').value,
+        nationality: document.getElementById('nationality').value,
         age: document.getElementById('age').value,
-        phone: phoneInput.value.trim(),
-        whatsapp: whatsappInput.value.trim(),
-        currentCountry: document.getElementById('currentCountry').value.trim(),
-        position: positionSelect.value,
+        phone: document.getElementById('phone').value,
+        whatsapp: document.getElementById('whatsapp').value,
+        currentCountry: document.getElementById('currentCountry').value,
+        position: document.getElementById('position').value,
         education: document.getElementById('education').value,
         timestamp: new Date().toISOString()
       };
 
-      if (!data.fullName || !data.nationality || !data.age || !data.phone || !data.whatsapp || !data.currentCountry || !data.position || !data.education) {
-        alert('Please fill all fields before submitting.');
-        return;
-      }
-
-      const ageNum = parseInt(data.age, 10);
-      if (ageNum < activeMinAge || ageNum > activeMaxAge) {
-        alert(`For ${data.position}, the age must be between ${activeMinAge} and ${activeMaxAge} years.`);
-        return;
-      }
-
-      // Visual feedback
-      const originalBtnText = submitBtn.innerHTML;
-      submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
-      submitBtn.disabled = true;
-
-      // Build form data string
       const formData = new URLSearchParams();
-      for (const key in data) {
-        formData.append(key, data[key]);
-      }
+      for (const key in data) formData.append(key, data[key]);
 
-      // XMLHttpRequest (Guaranteed to work with Google Apps Script)
       const xhr = new XMLHttpRequest();
       xhr.open("POST", GOOGLE_SHEET_WEBAPP_URL, true);
       xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
       
       xhr.onload = function() {
-        // Data sent successfully
-        if (typeof fbq === 'function') fbq('track', 'Lead');
-        localStorage.setItem('sais_applied', 'true');
-        returningClientBox.classList.remove('hidden');
-        cvWhatsappSection.classList.remove('hidden');
-        
-        const waMessage = `Hello SAIS Group, I have submitted my application for the *${data.position}*.\n\n*Name:* ${data.fullName}\n*Nationality:* ${data.nationality}\n*Age:* ${data.age}\n*Phone:* ${data.phone}\n*Current Country:* ${data.currentCountry}\n*Education:* ${data.education}\n\nPlease confirm my application. I am ready to share my CV.`;
-        const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
-        window.open(waUrl, '_blank');
-
-        submitBtn.innerHTML = originalBtnText;
+        if (xhr.status === 200) {
+          alert("SUCCESS! Data sent to Google Sheet. Check your sheet now.");
+        } else {
+          alert("Finished, but status was: " + xhr.status + ". Data might still be saved.");
+        }
+        submitBtn.innerText = "Submit Test";
         submitBtn.disabled = false;
+        document.getElementById('applicationForm').reset();
       };
 
       xhr.onerror = function() {
-        // Even if there is a network error, open WhatsApp so the lead is not lost
-        const waMessage = `Hello SAIS Group, I have submitted my application for the *${data.position}*.\n\n*Name:* ${data.fullName}\n*Nationality:* ${data.nationality}\n*Age:* ${data.age}\n*Phone:* ${data.phone}\n*Current Country:* ${data.currentCountry}\n*Education:* ${data.education}\n\nPlease confirm my application.`;
-        const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
-        window.open(waUrl, '_blank');
-
-        submitBtn.innerHTML = originalBtnText;
+        alert("Network Error: The request was blocked by the browser or the URL is wrong. Check the URL.");
+        submitBtn.innerText = "Submit Test";
         submitBtn.disabled = false;
       };
 
       xhr.send(formData.toString());
-    });
-
-    window.addEventListener('DOMContentLoaded', () => {
-      if (localStorage.getItem('sais_applied') === 'true') {
-        returningClientBox.classList.remove('hidden');
-        cvWhatsappSection.classList.remove('hidden');
-      }
-      setActiveTab('germany');
     });
   </script>
 </body>
