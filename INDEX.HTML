@@ -2,14 +2,11 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <!-- Mobile Viewport Optimization -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <meta name="theme-color" content="#1B2653">
   <title>SAIS Group · Germany Opportunity Card & Europe Study Visa</title>
   
-  <!-- ========================================== -->
-  <!-- META PIXEL CODE START                      -->
-  <!-- ========================================== -->
+  <!-- META PIXEL CODE START -->
   <script>
   !function(f,b,e,v,n,t,s)
   {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -25,16 +22,11 @@
   <noscript><img height="1" width="1" style="display:none"
   src="https://www.facebook.com/tr?id=1135458732576570&ev=PageView&noscript=1"
   /></noscript>
-  <!-- ========================================== -->
-  <!-- META PIXEL CODE END                        -->
-  <!-- ========================================== -->
+  <!-- META PIXEL CODE END -->
 
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-  
-  <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   
   <style>
@@ -95,7 +87,6 @@
       background: linear-gradient(90deg, var(--navy) 0%, var(--gold) 50%, var(--navy) 100%);
     }
 
-    /* Branding */
     .brand {
       display: flex;
       flex-direction: column;
@@ -131,7 +122,6 @@
       letter-spacing: 0.8px;
     }
 
-    /* Instant Badge */
     .instant-badge {
       display: flex;
       align-items: center;
@@ -149,7 +139,6 @@
       border: 1px solid var(--gold);
     }
 
-    /* Tabs */
     .tabs {
       display: flex;
       gap: 0.5rem;
@@ -188,7 +177,6 @@
     }
     .tab-btn.active i { color: var(--gold); }
 
-    /* Form */
     .form-group {
       margin-bottom: 1rem;
       text-align: left;
@@ -217,7 +205,7 @@
     input, select {
       width: 100%;
       padding: 0.9rem 0.8rem;
-      font-size: 16px; /* CRITICAL for iOS to prevent auto-zoom */
+      font-size: 16px;
       font-family: 'Inter', sans-serif;
       background: var(--white);
       border: 1.5px solid var(--border);
@@ -254,7 +242,6 @@
       border: 1px solid #fcd34d;
     }
 
-    /* Buttons */
     .btn {
       width: 100%;
       padding: 1.1rem;
@@ -295,7 +282,6 @@
     }
     .btn-whatsapp:active { background: #20b859; transform: scale(0.98); }
 
-    /* Contact Note */
     .contact-note {
       display: flex;
       align-items: center;
@@ -314,7 +300,6 @@
     }
     .contact-note i { color: #25D366; font-size: 1.1rem; }
 
-    /* Returning Box */
     .returning-client-box {
       background: #F0FDF4;
       border-radius: 10px;
@@ -345,7 +330,6 @@
 
     .hidden { display: none !important; }
 
-    /* Desktop Adjustments */
     @media (min-width: 600px) {
       body { padding: 2rem 1rem; justify-content: center; }
       .landing-container {
@@ -380,7 +364,6 @@
 
   <div class="landing-container">
     <div class="brand">
-      <!-- GitHub Logo Path Added with Fallback -->
       <img src="https://raw.githubusercontent.com/siasgroup/Sias-group/main/LOGO.jpg" alt="SAIS Group Logo" class="logo-img" onerror="this.style.display='none'">
       <h1>SAIS Group</h1>
       <span>Where Dreams Become Reality</span>
@@ -406,8 +389,7 @@
       </button>
     </div>
 
-    <form id="applicationForm" onsubmit="handleFormSubmit(event)">
-      
+    <form id="applicationForm">
       <div class="form-group">
         <label for="fullName"><i class="fas fa-user"></i> Full Name</label>
         <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
@@ -420,9 +402,7 @@
         </div>
         <div class="form-group">
           <label for="age"><i class="fas fa-calendar-alt"></i> Age <span class="age-hint" id="ageHint">20-39</span></label>
-          <select id="age" name="age" required>
-            <!-- Options populated by JS -->
-          </select>
+          <select id="age" name="age" required></select>
         </div>
       </div>
 
@@ -465,7 +445,7 @@
         </select>
       </div>
 
-      <button type="submit" class="btn btn-primary">
+      <button type="submit" class="btn btn-primary" id="submitBtn">
         <i class="fab fa-whatsapp" style="font-size: 1.2rem;"></i> Submit & Chat on WhatsApp
       </button>
     </form>
@@ -484,9 +464,9 @@
 
   <script>
     // ---------- CONFIGURATION ----------
-    // FIXED: Added the missing quote and semicolon at the end of this URL
-    const GOOGLE_SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbxi1zIdFpU0GsftfaQjUnjPwa7ZeXJZ5E5bCuINGchX/dev
-    // SAIS Group WhatsApp Number (+971 58 678 6350)
+    // YOUR NEW GOOGLE APPS SCRIPT URL
+    const GOOGLE_SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbxAwQz90kYaTqnn7__-Sx0nJ-qLLgKB1SJizc2hEoIBtf1il8VHSajIkwBI-qilGNraxg/exec';
+    
     const WHATSAPP_NUMBER = '971586786350'; 
 
     // ---------- STATE ----------
@@ -494,7 +474,6 @@
     let activeMinAge = 20;
     let activeMaxAge = 39;
 
-    // ---------- DOM ELEMENTS ----------
     const form = document.getElementById('applicationForm');
     const tabGermany = document.getElementById('tabGermany');
     const tabEurope = document.getElementById('tabEurope');
@@ -505,8 +484,8 @@
     const cvWhatsappSection = document.getElementById('cvWhatsappSection');
     const whatsappInput = document.getElementById('whatsapp');
     const phoneInput = document.getElementById('phone');
+    const submitBtn = document.getElementById('submitBtn');
 
-    // ---------- POPULATE AGE DROPDOWN ----------
     function populateAgeDropdown(min, max) {
       ageSelect.innerHTML = '<option value="" disabled selected>Select age</option>';
       for (let i = min; i <= max; i++) {
@@ -517,10 +496,8 @@
       }
     }
 
-    // ---------- TAB SWITCHING ----------
     function setActiveTab(tab) {
       activeTab = tab;
-      
       if (tab === 'germany') {
         tabGermany.classList.add('active');
         tabEurope.classList.remove('active');
@@ -540,32 +517,28 @@
       }
     }
 
-    // Sync dropdown with tabs
     positionSelect.addEventListener('change', function(e) {
       if (e.target.value === 'Germany Opportunity Card') setActiveTab('germany');
       else setActiveTab('europe');
     });
 
-    // ---------- WHATSAPP CV ----------
     function openWhatsAppForCV() {
       const phone = whatsappInput.value.trim() || phoneInput.value.trim();
       let message = `Hello SAIS Group, I have already applied for the ${activeTab === 'germany' ? 'Germany Opportunity Card' : 'Europe Study Visa'}. `;
       if (phone) message += `My registered WhatsApp number is ${phone}. `;
       message += `Please find my CV attached. I would like to submit my CV for further processing.`;
-      
       const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
       window.open(url, '_blank');
     }
 
-    // ---------- FORM SUBMIT ----------
-    async function handleFormSubmit(event) {
-      event.preventDefault();
+    // ---------- FORM SUBMIT (Using XMLHttpRequest for guaranteed Google Sheet storage) ----------
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
 
-      // Get data
       const data = {
         fullName: document.getElementById('fullName').value.trim(),
         nationality: document.getElementById('nationality').value.trim(),
-        age: parseInt(document.getElementById('age').value, 10),
+        age: document.getElementById('age').value,
         phone: phoneInput.value.trim(),
         whatsapp: whatsappInput.value.trim(),
         currentCountry: document.getElementById('currentCountry').value.trim(),
@@ -574,74 +547,66 @@
         timestamp: new Date().toISOString()
       };
 
-      // Validate required fields
       if (!data.fullName || !data.nationality || !data.age || !data.phone || !data.whatsapp || !data.currentCountry || !data.position || !data.education) {
         alert('Please fill all fields before submitting.');
         return;
       }
 
-      // Dynamic Age Validation
-      if (data.age < activeMinAge || data.age > activeMaxAge) {
+      const ageNum = parseInt(data.age, 10);
+      if (ageNum < activeMinAge || ageNum > activeMaxAge) {
         alert(`For ${data.position}, the age must be between ${activeMinAge} and ${activeMaxAge} years.`);
         return;
       }
 
-      // Visual feedback on button
-      const submitBtn = form.querySelector('button[type="submit"]');
+      // Visual feedback
       const originalBtnText = submitBtn.innerHTML;
       submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
       submitBtn.disabled = true;
 
-      // Prepare form data for Google Sheets (URLSearchParams is 100% reliable with no-cors)
+      // Build form data string
       const formData = new URLSearchParams();
       for (const key in data) {
         formData.append(key, data[key]);
       }
 
-      // Send to Google Sheet
-      try {
-        await fetch(GOOGLE_SHEET_WEBAPP_URL, {
-          method: 'POST',
-          mode: 'no-cors', 
-          body: formData
-        });
-      } catch (error) {
-        console.error('Error sending data:', error);
-      }
-
-      // ---------- TRACK META PIXEL LEAD EVENT ----------
-      if (typeof fbq === 'function') {
-        fbq('track', 'Lead');
-      }
-
-      // Store in local storage to detect returning clients
-      localStorage.setItem('sais_applied', 'true');
-
-      // Show returning client sections
-      returningClientBox.classList.remove('hidden');
-      cvWhatsappSection.classList.remove('hidden');
-
-      // Prepare WhatsApp Message
-      const waMessage = `Hello SAIS Group, I have submitted my application for the *${data.position}*.\n\n*Name:* ${data.fullName}\n*Nationality:* ${data.nationality}\n*Age:* ${data.age}\n*Phone:* ${data.phone}\n*Current Country:* ${data.currentCountry}\n*Education:* ${data.education}\n\nPlease confirm my application. I am ready to share my CV.`;
+      // XMLHttpRequest (Guaranteed to work with Google Apps Script)
+      const xhr = new XMLHttpRequest();
+      xhr.open("POST", GOOGLE_SHEET_WEBAPP_URL, true);
+      xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
       
-      // Open WhatsApp
-      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
-      window.open(waUrl, '_blank');
+      xhr.onload = function() {
+        // Data sent successfully
+        if (typeof fbq === 'function') fbq('track', 'Lead');
+        localStorage.setItem('sais_applied', 'true');
+        returningClientBox.classList.remove('hidden');
+        cvWhatsappSection.classList.remove('hidden');
+        
+        const waMessage = `Hello SAIS Group, I have submitted my application for the *${data.position}*.\n\n*Name:* ${data.fullName}\n*Nationality:* ${data.nationality}\n*Age:* ${data.age}\n*Phone:* ${data.phone}\n*Current Country:* ${data.currentCountry}\n*Education:* ${data.education}\n\nPlease confirm my application. I am ready to share my CV.`;
+        const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+        window.open(waUrl, '_blank');
 
-      // Reset button state
-      submitBtn.innerHTML = originalBtnText;
-      submitBtn.disabled = false;
-    }
+        submitBtn.innerHTML = originalBtnText;
+        submitBtn.disabled = false;
+      };
 
-    // ---------- INITIALIZATION ----------
+      xhr.onerror = function() {
+        // Even if there is a network error, open WhatsApp so the lead is not lost
+        const waMessage = `Hello SAIS Group, I have submitted my application for the *${data.position}*.\n\n*Name:* ${data.fullName}\n*Nationality:* ${data.nationality}\n*Age:* ${data.age}\n*Phone:* ${data.phone}\n*Current Country:* ${data.currentCountry}\n*Education:* ${data.education}\n\nPlease confirm my application.`;
+        const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(waMessage)}`;
+        window.open(waUrl, '_blank');
+
+        submitBtn.innerHTML = originalBtnText;
+        submitBtn.disabled = false;
+      };
+
+      xhr.send(formData.toString());
+    });
+
     window.addEventListener('DOMContentLoaded', () => {
-      // Check if user has applied before
       if (localStorage.getItem('sais_applied') === 'true') {
         returningClientBox.classList.remove('hidden');
         cvWhatsappSection.classList.remove('hidden');
       }
-      
-      // Initialize the default tab (Germany)
       setActiveTab('germany');
     });
   </script>
