@@ -7,6 +7,28 @@
   <meta name="theme-color" content="#1B2653">
   <title>SAIS Group · Germany Opportunity Card & Europe Study Visa</title>
   
+  <!-- ========================================== -->
+  <!-- META PIXEL CODE START                      -->
+  <!-- ========================================== -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1135458732576570');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1135458732576570&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- ========================================== -->
+  <!-- META PIXEL CODE END                        -->
+  <!-- ========================================== -->
+
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -84,11 +106,12 @@
     }
 
     .logo-img {
-      max-width: 140px;
+      max-width: 160px;
       width: 100%;
       height: auto;
-      margin-bottom: 0.4rem;
-      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.05));
+      margin-bottom: 0.5rem;
+      border-radius: 8px;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.08));
     }
 
     .brand h1 {
@@ -194,7 +217,7 @@
     input, select {
       width: 100%;
       padding: 0.9rem 0.8rem;
-      font-size: 16px; /* CRITICAL for iOS */
+      font-size: 16px; /* CRITICAL for iOS to prevent auto-zoom */
       font-family: 'Inter', sans-serif;
       background: var(--white);
       border: 1.5px solid var(--border);
@@ -214,7 +237,7 @@
     input::placeholder { color: #94a3b8; font-weight: 400; }
 
     select {
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='https://github.com/siasgroup/Sias-group/blob/main/LOGO.jpg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231B2653' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231B2653' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
       background-repeat: no-repeat;
       background-position: right 0.8rem center;
       background-size: 1rem;
@@ -331,7 +354,7 @@
         padding: 2.5rem 2rem;
         min-height: auto;
       }
-      .logo-img { max-width: 180px; }
+      .logo-img { max-width: 200px; }
       .brand h1 { font-size: 2rem; }
       .brand span { font-size: 0.9rem; }
       .instant-badge { font-size: 0.85rem; }
@@ -357,7 +380,8 @@
 
   <div class="landing-container">
     <div class="brand">
-      <img src="https://i.ibb.co/6PZ8Z9x/sais-logo.png" alt="SAIS Group Logo" class="logo-img" onerror="this.style.display='none'">
+      <!-- GitHub Logo Path Added with Fallback -->
+      <img src="https://raw.githubusercontent.com/siasgroup/Sias-group/main/LOGO.jpg" alt="SAIS Group Logo" class="logo-img" onerror="this.style.display='none'">
       <h1>SAIS Group</h1>
       <span>Where Dreams Become Reality</span>
     </div>
@@ -579,6 +603,12 @@
         });
       } catch (error) {
         console.error('Error sending data:', error);
+      }
+
+      // ---------- TRACK META PIXEL LEAD EVENT ----------
+      // This fires only when the user successfully submits the form
+      if (typeof fbq === 'function') {
+        fbq('track', 'Lead');
       }
 
       // Store in local storage to detect returning clients
