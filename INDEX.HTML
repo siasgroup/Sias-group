@@ -484,8 +484,8 @@
 
   <script>
     // ---------- CONFIGURATION ----------
-    // REPLACE THIS with your actual Google Apps Script Web App URL
-    const GOOGLE_SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/YOUR_SCRIPT_ID_HERE/exec'; 
+    // YOUR ACTUAL GOOGLE APPS SCRIPT URL
+    const GOOGLE_SHEET_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbxKGpvRh3c3Tb7K6P0QqA-Y0Wktjn9fiYUNlwE9NMO1ZzNDHAV9h3MNZ4O0gTcMwFtnpw/exec'; 
     
     // SAIS Group WhatsApp Number (+971 58 678 6350)
     const WHATSAPP_NUMBER = '971586786350'; 
@@ -593,20 +593,24 @@
       submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
       submitBtn.disabled = true;
 
+      // Prepare form data for Google Sheets (URLSearchParams is 100% reliable with no-cors)
+      const formData = new URLSearchParams();
+      for (const key in data) {
+        formData.append(key, data[key]);
+      }
+
       // Send to Google Sheet
       try {
         await fetch(GOOGLE_SHEET_WEBAPP_URL, {
           method: 'POST',
           mode: 'no-cors', 
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(data)
+          body: formData
         });
       } catch (error) {
         console.error('Error sending data:', error);
       }
 
       // ---------- TRACK META PIXEL LEAD EVENT ----------
-      // This fires only when the user successfully submits the form
       if (typeof fbq === 'function') {
         fbq('track', 'Lead');
       }
